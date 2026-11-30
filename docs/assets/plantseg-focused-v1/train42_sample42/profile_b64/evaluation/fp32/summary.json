@@ -1,0 +1,148 @@
+{
+  "method": "fp32",
+  "classification_accuracy": 0.657608687877655,
+  "macro_f1": 0.6281571329922155,
+  "test_n": 184,
+  "xai_n": 128,
+  "invalid_candidate_map_rate": 0.0,
+  "invalid_reference_map_rate": 0.0,
+  "estimated_bytes": 16957336,
+  "seconds": 58.31946872200024,
+  "quantus_protocol": "per_image_seeded_degenerate_guard_v2",
+  "cosine": {
+    "mean": 0.9999999990686774,
+    "ci95": [
+      0.9999999878928065,
+      1.0000000116415322
+    ],
+    "n_valid": 128
+  },
+  "cosine_both_correct": {
+    "mean": 1.0000000066227384,
+    "ci95": [
+      0.9999999896979627,
+      1.0000000220757943
+    ],
+    "n_valid": 81
+  },
+  "spearman": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 128
+  },
+  "spearman_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 81
+  },
+  "iou15": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 128
+  },
+  "iou15_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 81
+  },
+  "iou10": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 128
+  },
+  "iou10_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 81
+  },
+  "iou20": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 128
+  },
+  "iou20_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 81
+  },
+  "deletion_auc": {
+    "mean": 0.16463608363824778,
+    "ci95": [
+      0.14683430762766658,
+      0.18265464254403171
+    ],
+    "n_valid": 128
+  },
+  "deletion_auc_both_correct": {
+    "mean": 0.16915517129805976,
+    "ci95": [
+      0.14671455247314266,
+      0.19187733597674012
+    ],
+    "n_valid": 81
+  },
+  "insertion_auc": {
+    "mean": 0.2440650886094467,
+    "ci95": [
+      0.22412858604146235,
+      0.26333661673359005
+    ],
+    "n_valid": 128
+  },
+  "insertion_auc_both_correct": {
+    "mean": 0.259857430006673,
+    "ci95": [
+      0.233849015515062,
+      0.28466421006040926
+    ],
+    "n_valid": 81
+  },
+  "quantus_gini": {
+    "mean": 0.5687689131600242,
+    "ci95": [
+      0.5164563984219547,
+      0.6162815105617435
+    ],
+    "n_valid": 16
+  },
+  "quantus_avg_sensitivity": {
+    "mean": 0.05672931952867657,
+    "ci95": [
+      0.0460315444227308,
+      0.068500115837669
+    ],
+    "n_valid": 16
+  },
+  "quantus_degenerate_perturbation_rate": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "n_valid": 16
+  }
+}

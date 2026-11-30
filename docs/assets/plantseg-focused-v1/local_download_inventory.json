@@ -1,0 +1,23 @@
+{
+  "archives": [
+    {
+      "name": "plantseg_focused_v1-20261116T172441Z-1-001.zip",
+      "bytes": 1362340047
+    },
+    {
+      "name": "plantseg_focused_v1-20261116T172441Z-1-002.zip",
+      "bytes": 1490004832
+    },
+    {
+      "name": "plantseg_focused_v1-20261116T172441Z-1-003.zip",
+      "bytes": 1316960456
+    },
+    {
+      "name": "plantseg_focused_v1-20261116T172441Z-1-004.zip",
+      "bytes": 1289226437
+    }
+  ],
+  "files": 3066,
+  "uncompressed_bytes": 8624894237,
+  "verification": "ZIP CRC checked while reading every file; safe path validation; original artifact bytes preserved"
+}

@@ -1,0 +1,31 @@
+{
+  "changed_files": [
+    "experiment.py",
+    "explanations.py"
+  ],
+  "original_source_hashes": {
+    "allocation.py": "2af9d893cac47afb9adb2df165dccd7ccb5de2d1aff2b8625200938c0a065aad",
+    "config.py": "7d1a68d7ed9fa20e51e8fadb578a081013be3a6da3af83a786f63942ee330eac",
+    "data.py": "eb128e092ff665355107880db269103f02b6c66cccfdf9148fd105d3a7209033",
+    "experiment.py": "57dccf95e58adcb876b4de124ef32ae9e6a0b96efb98bdbfbd5219ee566d6b22",
+    "profiling.py": "586eeaa86d544942fcd0254793affcc3a9f2647956a35903ebdec222735993f9",
+    "explanations.py": "f2e82a7c3391eaf0710502927211380f5e4a45f7641d5296b1e823d998180efc",
+    "quantization.py": "2c86a0c4fb606b11db895efa7a461f5d54072f7df4e89b7987c98b4dd70186af",
+    "utils.py": "107bd6ab756fc82a5c546737e4cdfef6259ad9183b3430b3748b2d45d27b6092",
+    "__init__.py": "cfb56e16fe0bc520c60f364a01bfdb4c642b412327aeca31e543b3653f8f171a"
+  },
+  "evaluation_source_hashes": {
+    "allocation.py": "2af9d893cac47afb9adb2df165dccd7ccb5de2d1aff2b8625200938c0a065aad",
+    "config.py": "7d1a68d7ed9fa20e51e8fadb578a081013be3a6da3af83a786f63942ee330eac",
+    "data.py": "eb128e092ff665355107880db269103f02b6c66cccfdf9148fd105d3a7209033",
+    "experiment.py": "1c6de7a4ff929acf471d188a06bb1771b50e1cee681279b4ba31d44bb75433ef",
+    "profiling.py": "586eeaa86d544942fcd0254793affcc3a9f2647956a35903ebdec222735993f9",
+    "explanations.py": "eb2be3442cddf68fd0fa28fd749f668311f4cba8faa9739e5d8c520b7178b44d",
+    "quantization.py": "2c86a0c4fb606b11db895efa7a461f5d54072f7df4e89b7987c98b4dd70186af",
+    "utils.py": "107bd6ab756fc82a5c546737e4cdfef6259ad9183b3430b3748b2d45d27b6092",
+    "__init__.py": "cfb56e16fe0bc520c60f364a01bfdb4c642b412327aeca31e543b3653f8f171a"
+  },
+  "checkpoint_sha256": "775335e6076eb9d4770dba6fab830929057f953b99eae1bd93c17f5f65d11aee",
+  "scope": "Quantus per-image degeneracy guard; refresh only Quantus subset in completed branches",
+  "original_training_profiling_and_plans_preserved": true
+}

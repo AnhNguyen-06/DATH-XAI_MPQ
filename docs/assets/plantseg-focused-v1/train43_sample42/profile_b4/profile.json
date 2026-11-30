@@ -1,0 +1,2318 @@
+{
+  "signature": "a49e2d422d69e42a5372cdff73837ccea7da0fddec1aa024724ea9ee1264f99d",
+  "layers": {
+    "conv_stem": {
+      "numel": 432,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.26171875,
+          "xai_drift": 0.7637973269698682,
+          "invalid_map_count": 0,
+          "seconds": 11.326257341999735,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.6386321504668971,
+          "invalid_map_count": 0,
+          "seconds": 11.395955599000445,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.005859375,
+          "xai_drift": 0.6064943148444719,
+          "invalid_map_count": 0,
+          "seconds": 11.418198919000133,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.0.0.conv_dw": {
+      "numel": 144,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.298828125,
+          "xai_drift": 0.7904227472984212,
+          "invalid_map_count": 0,
+          "seconds": 11.02551167799993,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.03125,
+          "xai_drift": 0.652760804344567,
+          "invalid_map_count": 0,
+          "seconds": 10.684885057999963,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.5863158945960439,
+          "invalid_map_count": 0,
+          "seconds": 11.039321773000665,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.0.0.conv_pw": {
+      "numel": 256,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.2109375,
+          "xai_drift": 0.7602553244766526,
+          "invalid_map_count": 0,
+          "seconds": 11.246180670000285,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.04296875,
+          "xai_drift": 0.6411022837771252,
+          "invalid_map_count": 0,
+          "seconds": 11.036534446999212,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.5880033121451338,
+          "invalid_map_count": 0,
+          "seconds": 10.677934137999728,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.0.conv_pw": {
+      "numel": 1024,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.287109375,
+          "xai_drift": 0.7736630411377649,
+          "invalid_map_count": 0,
+          "seconds": 10.798821631000465,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.025390625,
+          "xai_drift": 0.6409342051498272,
+          "invalid_map_count": 0,
+          "seconds": 11.027479786000185,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.015625,
+          "xai_drift": 0.5726218481835943,
+          "invalid_map_count": 0,
+          "seconds": 11.211117643999387,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.0.conv_dw": {
+      "numel": 576,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.4296875,
+          "xai_drift": 0.8695508315293001,
+          "invalid_map_count": 2,
+          "seconds": 11.468298122000306,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.109375,
+          "xai_drift": 0.6862728179022796,
+          "invalid_map_count": 0,
+          "seconds": 10.331714393999391,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.01953125,
+          "xai_drift": 0.5896895057817957,
+          "invalid_map_count": 0,
+          "seconds": 11.182402694000302,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.0.conv_pwl": {
+      "numel": 1536,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.34765625,
+          "xai_drift": 0.8202580955866643,
+          "invalid_map_count": 0,
+          "seconds": 11.518191296999248,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.015625,
+          "xai_drift": 0.622087221853008,
+          "invalid_map_count": 0,
+          "seconds": 11.377472668999872,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.5891017215746258,
+          "invalid_map_count": 0,
+          "seconds": 10.929781910999736,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.1.conv_pw": {
+      "numel": 1728,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.07421875,
+          "xai_drift": 0.6317521904072068,
+          "invalid_map_count": 0,
+          "seconds": 10.821577478999643,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.005859375,
+          "xai_drift": 0.5771289234465014,
+          "invalid_map_count": 0,
+          "seconds": 11.476299271000244,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.01953125,
+          "xai_drift": 0.5711344279178829,
+          "invalid_map_count": 0,
+          "seconds": 11.286631482000303,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.1.conv_dw": {
+      "numel": 648,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.42578125,
+          "xai_drift": 0.842131829555773,
+          "invalid_map_count": 0,
+          "seconds": 11.345783945000221,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.005859375,
+          "xai_drift": 0.6051093613399623,
+          "invalid_map_count": 0,
+          "seconds": 10.214465512999595,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.017578125,
+          "xai_drift": 0.575616974400927,
+          "invalid_map_count": 0,
+          "seconds": 11.210409864999747,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.1.1.conv_pwl": {
+      "numel": 1728,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.37109375,
+          "xai_drift": 0.7887920189909029,
+          "invalid_map_count": 0,
+          "seconds": 11.469382930999927,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.611733610737838,
+          "invalid_map_count": 0,
+          "seconds": 11.325713743999586,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.5634925930713642,
+          "invalid_map_count": 0,
+          "seconds": 10.784785546000421,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.0.conv_pw": {
+      "numel": 1728,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.21484375,
+          "xai_drift": 0.743579487694205,
+          "invalid_map_count": 0,
+          "seconds": 10.879375368000183,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.009765625,
+          "xai_drift": 0.5992179857253043,
+          "invalid_map_count": 0,
+          "seconds": 11.410472946000482,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.5774816687241683,
+          "invalid_map_count": 0,
+          "seconds": 11.379170944999714,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.0.conv_dw": {
+      "numel": 1800,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.0234375,
+          "xai_drift": 0.71256374586049,
+          "invalid_map_count": 0,
+          "seconds": 11.121062712999446,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.5868812928269564,
+          "invalid_map_count": 0,
+          "seconds": 10.271112377999998,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.5628650653175713,
+          "invalid_map_count": 0,
+          "seconds": 11.32277038400025,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.0.se.conv_reduce": {
+      "numel": 1728,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.1063658350937545,
+          "invalid_map_count": 0,
+          "seconds": 11.43963730500036,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.0,
+          "invalid_map_count": 0,
+          "seconds": 11.25636856500023,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.0,
+          "invalid_map_count": 0,
+          "seconds": 10.856223363000026,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.0.se.conv_expand": {
+      "numel": 1728,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.0,
+          "invalid_map_count": 0,
+          "seconds": 10.938935958000002,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.0,
+          "invalid_map_count": 0,
+          "seconds": 11.465231349999158,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.0,
+          "invalid_map_count": 0,
+          "seconds": 11.38933126700067,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.0.conv_pwl": {
+      "numel": 2880,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.4296875,
+          "xai_drift": 0.8746004429785412,
+          "invalid_map_count": 0,
+          "seconds": 11.29871532299967,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.048828125,
+          "xai_drift": 0.6187108667230792,
+          "invalid_map_count": 0,
+          "seconds": 10.28148013000009,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.01171875,
+          "xai_drift": 0.564157794276819,
+          "invalid_map_count": 0,
+          "seconds": 11.30807589899996,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.1.conv_pw": {
+      "numel": 4800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.025390625,
+          "xai_drift": 0.6355693079719594,
+          "invalid_map_count": 0,
+          "seconds": 11.494160508000277,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.013671875,
+          "xai_drift": 0.5903424627684879,
+          "invalid_map_count": 0,
+          "seconds": 11.394803211999715,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.5582964134643507,
+          "invalid_map_count": 0,
+          "seconds": 10.819044370000483,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.1.conv_dw": {
+      "numel": 3000,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.142578125,
+          "xai_drift": 0.7008250352331056,
+          "invalid_map_count": 0,
+          "seconds": 10.609300649000033,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.021484375,
+          "xai_drift": 0.5962141881180603,
+          "invalid_map_count": 0,
+          "seconds": 11.15358074300002,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0234375,
+          "xai_drift": 0.540723358231484,
+          "invalid_map_count": 0,
+          "seconds": 11.18120555600035,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.1.se.conv_reduce": {
+      "numel": 3840,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.021484375,
+          "xai_drift": 0.5928154619022717,
+          "invalid_map_count": 0,
+          "seconds": 11.229767335999895,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.5742235813838567,
+          "invalid_map_count": 0,
+          "seconds": 10.41940324799998,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.5368006601490831,
+          "invalid_map_count": 0,
+          "seconds": 11.212020424999537,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.1.se.conv_expand": {
+      "numel": 3840,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.04296875,
+          "xai_drift": 0.6025476881009724,
+          "invalid_map_count": 0,
+          "seconds": 11.215971267999521,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.009765625,
+          "xai_drift": 0.5528666727018858,
+          "invalid_map_count": 0,
+          "seconds": 11.363455710999915,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.5304702550708742,
+          "invalid_map_count": 0,
+          "seconds": 10.572504398000092,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.1.conv_pwl": {
+      "numel": 4800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.080078125,
+          "xai_drift": 0.6691691783529335,
+          "invalid_map_count": 0,
+          "seconds": 10.682295005000014,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.015625,
+          "xai_drift": 0.5757823440645471,
+          "invalid_map_count": 0,
+          "seconds": 11.351554961999682,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.5370298635618767,
+          "invalid_map_count": 0,
+          "seconds": 11.309998596000696,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.2.conv_pw": {
+      "numel": 4800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.064453125,
+          "xai_drift": 0.6142235444541875,
+          "invalid_map_count": 0,
+          "seconds": 11.217518792000192,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.5461201303534864,
+          "invalid_map_count": 0,
+          "seconds": 10.345094127000266,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.01953125,
+          "xai_drift": 0.5245602885172562,
+          "invalid_map_count": 0,
+          "seconds": 11.306543996999608,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.2.conv_dw": {
+      "numel": 3000,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.083984375,
+          "xai_drift": 0.6736561831536738,
+          "invalid_map_count": 0,
+          "seconds": 11.494298949999575,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.04296875,
+          "xai_drift": 0.5727064335941168,
+          "invalid_map_count": 0,
+          "seconds": 11.256479759000285,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.5315120182900757,
+          "invalid_map_count": 0,
+          "seconds": 10.550609384999916,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.2.se.conv_reduce": {
+      "numel": 3840,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.01953125,
+          "xai_drift": 0.6255904473676493,
+          "invalid_map_count": 0,
+          "seconds": 10.942528313999901,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.5482377499942972,
+          "invalid_map_count": 0,
+          "seconds": 11.323993565999444,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.5025042830116517,
+          "invalid_map_count": 0,
+          "seconds": 11.330719558000055,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.2.se.conv_expand": {
+      "numel": 3840,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.0546875,
+          "xai_drift": 0.5865667529758389,
+          "invalid_map_count": 0,
+          "seconds": 11.189668916999835,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.5475277378988334,
+          "invalid_map_count": 0,
+          "seconds": 10.30588696400082,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0234375,
+          "xai_drift": 0.49210679734309054,
+          "invalid_map_count": 0,
+          "seconds": 11.339994339999976,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.2.2.conv_pwl": {
+      "numel": 4800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.060546875,
+          "xai_drift": 0.6521368158665899,
+          "invalid_map_count": 0,
+          "seconds": 11.455628725000679,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.013671875,
+          "xai_drift": 0.544651805132315,
+          "invalid_map_count": 0,
+          "seconds": 11.276425143000779,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0078125,
+          "xai_drift": 0.4774913450261894,
+          "invalid_map_count": 0,
+          "seconds": 10.391409497000495,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.0.conv_pw": {
+      "numel": 9600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.140625,
+          "xai_drift": 0.7054132382360704,
+          "invalid_map_count": 0,
+          "seconds": 10.995959212999878,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.009765625,
+          "xai_drift": 0.5458314525962968,
+          "invalid_map_count": 0,
+          "seconds": 11.200882310000452,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.48754260498694224,
+          "invalid_map_count": 0,
+          "seconds": 11.351425344000745,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.0.conv_dw": {
+      "numel": 2160,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.23828125,
+          "xai_drift": 0.7022762087816894,
+          "invalid_map_count": 0,
+          "seconds": 10.748146418000033,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.01953125,
+          "xai_drift": 0.5121784975443809,
+          "invalid_map_count": 0,
+          "seconds": 10.506356449000123,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.02734375,
+          "xai_drift": 0.46404471194380503,
+          "invalid_map_count": 0,
+          "seconds": 11.347770002999823,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.0.conv_pwl": {
+      "numel": 19200,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.3984375,
+          "xai_drift": 0.858491226599148,
+          "invalid_map_count": 1,
+          "seconds": 11.30702254300013,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.064453125,
+          "xai_drift": 0.6055816794433425,
+          "invalid_map_count": 0,
+          "seconds": 11.385505265000575,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.029296875,
+          "xai_drift": 0.4775703822422397,
+          "invalid_map_count": 0,
+          "seconds": 10.588558702999762,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.1.conv_pw": {
+      "numel": 16000,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.04296875,
+          "xai_drift": 0.5786447679417852,
+          "invalid_map_count": 0,
+          "seconds": 11.04765587700058,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.4941765975818906,
+          "invalid_map_count": 0,
+          "seconds": 11.391870885000571,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.42740229958434295,
+          "invalid_map_count": 0,
+          "seconds": 11.423325990000194,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.1.conv_dw": {
+      "numel": 1800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.1171875,
+          "xai_drift": 0.6269657480105053,
+          "invalid_map_count": 0,
+          "seconds": 10.807669176000672,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.47132002812523277,
+          "invalid_map_count": 0,
+          "seconds": 10.59194299400042,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.4245385163116705,
+          "invalid_map_count": 0,
+          "seconds": 11.545713387000433,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.1.conv_pwl": {
+      "numel": 16000,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.310546875,
+          "xai_drift": 0.7743471783025468,
+          "invalid_map_count": 0,
+          "seconds": 11.271854960999917,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0703125,
+          "xai_drift": 0.4978239656177417,
+          "invalid_map_count": 0,
+          "seconds": 11.53648265099946,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.4332754915828465,
+          "invalid_map_count": 0,
+          "seconds": 10.370244233000449,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.2.conv_pw": {
+      "numel": 14720,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.025390625,
+          "xai_drift": 0.512542899172108,
+          "invalid_map_count": 0,
+          "seconds": 11.05374337899957,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.4480399868568475,
+          "invalid_map_count": 0,
+          "seconds": 11.100546084000598,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.015625,
+          "xai_drift": 0.390376252286489,
+          "invalid_map_count": 0,
+          "seconds": 11.177683953000269,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.2.conv_dw": {
+      "numel": 1656,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.064453125,
+          "xai_drift": 0.5413641172182193,
+          "invalid_map_count": 0,
+          "seconds": 10.658499443999972,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.025390625,
+          "xai_drift": 0.42392780251784107,
+          "invalid_map_count": 0,
+          "seconds": 10.536119067000072,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.3785423391807323,
+          "invalid_map_count": 0,
+          "seconds": 11.124819522000507,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.2.conv_pwl": {
+      "numel": 14720,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.203125,
+          "xai_drift": 0.7380868195965264,
+          "invalid_map_count": 0,
+          "seconds": 11.023627681000107,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.064453125,
+          "xai_drift": 0.4801653807011532,
+          "invalid_map_count": 0,
+          "seconds": 11.100564561999818,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.013671875,
+          "xai_drift": 0.3675385965506874,
+          "invalid_map_count": 0,
+          "seconds": 10.178808288000255,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.3.conv_pw": {
+      "numel": 14720,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.029296875,
+          "xai_drift": 0.5226614667546128,
+          "invalid_map_count": 0,
+          "seconds": 11.219477468999685,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.40386360847308295,
+          "invalid_map_count": 0,
+          "seconds": 11.24927142300021,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0234375,
+          "xai_drift": 0.3276639593780224,
+          "invalid_map_count": 0,
+          "seconds": 11.138093419999677,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.3.conv_dw": {
+      "numel": 1656,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.013671875,
+          "xai_drift": 0.5542587800082399,
+          "invalid_map_count": 0,
+          "seconds": 10.43262115699963,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.009765625,
+          "xai_drift": 0.39810149206474976,
+          "invalid_map_count": 0,
+          "seconds": 10.808060410000508,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.2939552991453373,
+          "invalid_map_count": 0,
+          "seconds": 11.141477559000123,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.3.3.conv_pwl": {
+      "numel": 14720,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.138671875,
+          "xai_drift": 0.577792819571331,
+          "invalid_map_count": 0,
+          "seconds": 11.357263356000658,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.42291382066120337,
+          "invalid_map_count": 0,
+          "seconds": 10.658818270000666,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.2850319595470169,
+          "invalid_map_count": 0,
+          "seconds": 10.61173504999988,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.0.conv_pw": {
+      "numel": 38400,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.193359375,
+          "xai_drift": 0.7106849954934829,
+          "invalid_map_count": 0,
+          "seconds": 11.337718914000106,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.3880536547728466,
+          "invalid_map_count": 0,
+          "seconds": 11.178880565999862,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.2324014407158255,
+          "invalid_map_count": 0,
+          "seconds": 11.196362587000294,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.0.conv_dw": {
+      "numel": 4320,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.189453125,
+          "xai_drift": 0.7043148434697659,
+          "invalid_map_count": 0,
+          "seconds": 10.376386092000757,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.3744021582638122,
+          "invalid_map_count": 0,
+          "seconds": 11.104955407999114,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.21330678273353004,
+          "invalid_map_count": 0,
+          "seconds": 11.17374441100037,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.0.se.conv_reduce": {
+      "numel": 57600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.033203125,
+          "xai_drift": 0.42612218102186106,
+          "invalid_map_count": 0,
+          "seconds": 11.078937804999441,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.01171875,
+          "xai_drift": 0.2537947824947783,
+          "invalid_map_count": 0,
+          "seconds": 10.190170514999409,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.19422608726963525,
+          "invalid_map_count": 0,
+          "seconds": 11.00214079699981,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.0.se.conv_expand": {
+      "numel": 57600,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.4770603055365031,
+          "invalid_map_count": 0,
+          "seconds": 11.345354012000826,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.01953125,
+          "xai_drift": 0.27242266499440415,
+          "invalid_map_count": 0,
+          "seconds": 11.243709554999441,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.19734755059180906,
+          "invalid_map_count": 0,
+          "seconds": 11.15988169100001,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.0.conv_pwl": {
+      "numel": 53760,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.279296875,
+          "xai_drift": 0.7810167972261207,
+          "invalid_map_count": 0,
+          "seconds": 10.383228535999478,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.01953125,
+          "xai_drift": 0.33550102158248307,
+          "invalid_map_count": 0,
+          "seconds": 11.20463675100018,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.19489739324428113,
+          "invalid_map_count": 0,
+          "seconds": 11.32434676899993,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.1.conv_pw": {
+      "numel": 75264,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.06640625,
+          "xai_drift": 0.47558137919218246,
+          "invalid_map_count": 0,
+          "seconds": 11.28150675300003,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.2401832269601723,
+          "invalid_map_count": 0,
+          "seconds": 10.606703610000295,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.17514696733309598,
+          "invalid_map_count": 0,
+          "seconds": 10.868406648000018,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.1.conv_dw": {
+      "numel": 6048,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.076171875,
+          "xai_drift": 0.5121336529038907,
+          "invalid_map_count": 0,
+          "seconds": 11.234109244999672,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.22453452750676914,
+          "invalid_map_count": 0,
+          "seconds": 11.214273065999805,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.013671875,
+          "xai_drift": 0.1677120343689996,
+          "invalid_map_count": 0,
+          "seconds": 11.013978855999994,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.1.se.conv_reduce": {
+      "numel": 112896,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.017578125,
+          "xai_drift": 0.3917412804911228,
+          "invalid_map_count": 0,
+          "seconds": 10.44173246399987,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.20617740338400528,
+          "invalid_map_count": 0,
+          "seconds": 11.300745593000102,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.1703572232806344,
+          "invalid_map_count": 0,
+          "seconds": 11.214172398999835,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.1.se.conv_expand": {
+      "numel": 112896,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.078125,
+          "xai_drift": 0.44790914712066265,
+          "invalid_map_count": 0,
+          "seconds": 11.320819022999785,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.19885355733476937,
+          "invalid_map_count": 0,
+          "seconds": 10.598569873000088,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.15819365137791264,
+          "invalid_map_count": 0,
+          "seconds": 11.028771489999599,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.4.1.conv_pwl": {
+      "numel": 75264,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.0625,
+          "xai_drift": 0.5165157726254548,
+          "invalid_map_count": 0,
+          "seconds": 11.326321460000145,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.21863221659974136,
+          "invalid_map_count": 0,
+          "seconds": 11.23399819899987,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.15250476981663622,
+          "invalid_map_count": 0,
+          "seconds": 11.162342417000218,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.0.conv_pw": {
+      "numel": 75264,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.162109375,
+          "xai_drift": 0.6753901879292273,
+          "invalid_map_count": 0,
+          "seconds": 10.368480014999477,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.009765625,
+          "xai_drift": 0.2537112938639529,
+          "invalid_map_count": 0,
+          "seconds": 11.154488637999748,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.133840555256388,
+          "invalid_map_count": 0,
+          "seconds": 11.409892779999609,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.0.conv_dw": {
+      "numel": 16800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.08203125,
+          "xai_drift": 0.594363025253946,
+          "invalid_map_count": 0,
+          "seconds": 11.149241621999863,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.17125865725856623,
+          "invalid_map_count": 0,
+          "seconds": 10.474944022000273,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.11580329166734143,
+          "invalid_map_count": 0,
+          "seconds": 10.97711857700051,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.0.se.conv_reduce": {
+      "numel": 112896,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.0546875,
+          "xai_drift": 0.37462581143929996,
+          "invalid_map_count": 0,
+          "seconds": 11.403833418999966,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.16562558955652149,
+          "invalid_map_count": 0,
+          "seconds": 11.297825771999669,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.11525910898467989,
+          "invalid_map_count": 0,
+          "seconds": 11.053905027999463,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.0.se.conv_expand": {
+      "numel": 112896,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.015625,
+          "xai_drift": 0.3381655401753546,
+          "invalid_map_count": 0,
+          "seconds": 10.278402723,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.1547264566744045,
+          "invalid_map_count": 0,
+          "seconds": 11.337045289999878,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.0078125,
+          "xai_drift": 0.10990094156621065,
+          "invalid_map_count": 0,
+          "seconds": 11.235987626999304,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.0.conv_pwl": {
+      "numel": 107520,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.25390625,
+          "xai_drift": 0.7160797414833516,
+          "invalid_map_count": 0,
+          "seconds": 11.203260755999509,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.015625,
+          "xai_drift": 0.22804260381577096,
+          "invalid_map_count": 0,
+          "seconds": 10.48392031900039,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.11033554448842407,
+          "invalid_map_count": 0,
+          "seconds": 10.886338491999595,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.1.conv_pw": {
+      "numel": 153600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.015625,
+          "xai_drift": 0.40926428630191014,
+          "invalid_map_count": 0,
+          "seconds": 11.214597376000711,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.1618343478846743,
+          "invalid_map_count": 0,
+          "seconds": 11.318247541999881,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.09850168632145295,
+          "invalid_map_count": 0,
+          "seconds": 10.749197926999841,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.1.conv_dw": {
+      "numel": 24000,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.029296875,
+          "xai_drift": 0.3565705819385932,
+          "invalid_map_count": 0,
+          "seconds": 10.525218003999726,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.15623893486579138,
+          "invalid_map_count": 0,
+          "seconds": 11.206967672000246,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.0870388046707484,
+          "invalid_map_count": 0,
+          "seconds": 11.209373408000829,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.1.se.conv_reduce": {
+      "numel": 230400,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.0078125,
+          "xai_drift": 0.34229328604692316,
+          "invalid_map_count": 0,
+          "seconds": 11.225478684000336,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.11318001361439596,
+          "invalid_map_count": 0,
+          "seconds": 10.29893200800143,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.0831318821607977,
+          "invalid_map_count": 0,
+          "seconds": 11.153258631999051,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.1.se.conv_expand": {
+      "numel": 230400,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.01171875,
+          "xai_drift": 0.3782336474193206,
+          "invalid_map_count": 0,
+          "seconds": 11.294346339000185,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.11552073714520311,
+          "invalid_map_count": 0,
+          "seconds": 11.20957172999988,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.009765625,
+          "xai_drift": 0.07971485979040777,
+          "invalid_map_count": 0,
+          "seconds": 10.639044135999939,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.1.conv_pwl": {
+      "numel": 153600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.044921875,
+          "xai_drift": 0.39257354819011236,
+          "invalid_map_count": 0,
+          "seconds": 10.787191561999862,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.13735680010615728,
+          "invalid_map_count": 0,
+          "seconds": 11.238375719000032,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.0723509323558304,
+          "invalid_map_count": 0,
+          "seconds": 11.24328408600013,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.2.conv_pw": {
+      "numel": 153600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.013671875,
+          "xai_drift": 0.41711272231960983,
+          "invalid_map_count": 0,
+          "seconds": 11.12611745599861,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.14237944567649635,
+          "invalid_map_count": 0,
+          "seconds": 10.404362311999648,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.06035696043256897,
+          "invalid_map_count": 0,
+          "seconds": 11.258757589999732,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.2.conv_dw": {
+      "numel": 24000,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.044921875,
+          "xai_drift": 0.2993171499330751,
+          "invalid_map_count": 0,
+          "seconds": 11.135923776999334,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.10988921002582346,
+          "invalid_map_count": 0,
+          "seconds": 11.363445127999512,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.05302625165235125,
+          "invalid_map_count": 0,
+          "seconds": 10.911948442999346,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.2.se.conv_reduce": {
+      "numel": 230400,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.005859375,
+          "xai_drift": 0.23440814222803075,
+          "invalid_map_count": 0,
+          "seconds": 10.668083460999696,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.07942284485663334,
+          "invalid_map_count": 0,
+          "seconds": 11.313309166000181,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.04599644979621677,
+          "invalid_map_count": 0,
+          "seconds": 11.341326158000811,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.2.se.conv_expand": {
+      "numel": 230400,
+      "choices": {
+        "2": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.2701659238058451,
+          "invalid_map_count": 0,
+          "seconds": 11.109708222998961,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.07970438237369061,
+          "invalid_map_count": 0,
+          "seconds": 10.302924966999853,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.038930026130656964,
+          "invalid_map_count": 0,
+          "seconds": 11.127994466000018,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.5.2.conv_pwl": {
+      "numel": 153600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.025390625,
+          "xai_drift": 0.3682757331308117,
+          "invalid_map_count": 0,
+          "seconds": 11.214157921000151,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.09263173636981825,
+          "invalid_map_count": 0,
+          "seconds": 11.182420470999205,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.00390625,
+          "xai_drift": 0.02786212183097042,
+          "invalid_map_count": 0,
+          "seconds": 10.458009715001026,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "blocks.6.0.conv": {
+      "numel": 153600,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.095703125,
+          "xai_drift": 0.6333848056093869,
+          "invalid_map_count": 0,
+          "seconds": 10.949947013999918,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.17275383667870067,
+          "invalid_map_count": 0,
+          "seconds": 11.302053436000278,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.0,
+          "xai_drift": 0.018654700257610696,
+          "invalid_map_count": 0,
+          "seconds": 11.17476815900045,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "conv_head": {
+      "numel": 1228800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.224609375,
+          "xai_drift": 0.6577497662393734,
+          "invalid_map_count": 0,
+          "seconds": 10.897609634999753,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.015625,
+          "xai_drift": 0.1612515369218972,
+          "invalid_map_count": 0,
+          "seconds": 10.432639945000119,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": 0.001953125,
+          "xai_drift": 0.01078885443293602,
+          "invalid_map_count": 0,
+          "seconds": 11.079922667999199,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    },
+    "classifier": {
+      "numel": 12800,
+      "choices": {
+        "2": {
+          "accuracy_drop": 0.01953125,
+          "xai_drift": 0.27856724284233575,
+          "invalid_map_count": 0,
+          "seconds": 11.125690845001373,
+          "peak_vram_bytes": 111605760
+        },
+        "4": {
+          "accuracy_drop": 0.00390625,
+          "xai_drift": 0.0568734076022616,
+          "invalid_map_count": 0,
+          "seconds": 11.276049770998725,
+          "peak_vram_bytes": 111605760
+        },
+        "8": {
+          "accuracy_drop": -0.001953125,
+          "xai_drift": 0.003218134573801883,
+          "invalid_map_count": 0,
+          "seconds": 10.335183688999678,
+          "peak_vram_bytes": 111605760
+        }
+      }
+    }
+  },
+  "reference": "W32/A8",
+  "reference_acc": 0.55078125,
+  "calibration_ids": [
+    "train:corn_gray_leaf_spot_33.jpg",
+    "train:corn_northern_leaf_blight_3.jpg",
+    "train:tomato_septoria_leaf_spot_17.jpg",
+    "train:corn_northern_leaf_blight_google_0051.jpg",
+    "train:tomato_early_blight_google_0322.jpg",
+    "train:tomato_leaf_mold_217.jpg",
+    "train:tomato_bacterial_leaf_spot_127.jpg",
+    "train:tomato_late_blight_google_0083.jpg",
+    "train:tomato_leaf_mold_180.jpg",
+    "train:tomato_leaf_mold_14.jpg",
+    "train:tomato_early_blight_google_0146.jpg",
+    "train:tomato_late_blight_google_0058.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0411.jpg",
+    "train:tomato_yellow_leaf_curl_virus_3.jpg",
+    "train:tomato_leaf_mold_71.jpg",
+    "train:corn_rust_92.jpg",
+    "train:tomato_leaf_mold_35.jpg",
+    "train:tomato_early_blight_google_0349.jpg",
+    "train:tomato_septoria_leaf_spot_205.jpg",
+    "train:corn_northern_leaf_blight_google_0045.jpg",
+    "train:tomato_leaf_mold_143.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0000.jpg",
+    "train:tomato_yellow_leaf_curl_virus_68.jpg",
+    "train:tomato_leaf_mold_google_0054.jpg",
+    "train:tomato_mosaic_virus_google_0022.jpg",
+    "train:corn_gray_leaf_spot_15.jpg",
+    "train:corn_rust_35.jpg",
+    "train:corn_rust_google_0031.jpg",
+    "train:corn_northern_leaf_blight_google_0112.jpg",
+    "train:corn_gray_leaf_spot_34.jpg",
+    "train:tomato_septoria_leaf_spot_26.jpg",
+    "train:corn_northern_leaf_blight_google_0075.jpg",
+    "train:tomato_early_blight_316.jpg",
+    "train:corn_northern_leaf_blight_google_0022.jpg",
+    "train:tomato_septoria_leaf_spot_google_0091.jpg",
+    "train:tomato_leaf_mold_236.jpg",
+    "train:tomato_late_blight_google_0101.jpg",
+    "train:tomato_mosaic_virus_google_0046.jpg",
+    "train:tomato_bacterial_leaf_spot_185.jpg",
+    "train:corn_northern_leaf_blight_46.jpg",
+    "train:tomato_yellow_leaf_curl_virus_28.jpg",
+    "train:tomato_late_blight_google_0015.jpg",
+    "train:corn_gray_leaf_spot_google_0088.jpg",
+    "train:tomato_early_blight_google_0081.jpg",
+    "train:corn_gray_leaf_spot_google_0151.jpg",
+    "train:tomato_septoria_leaf_spot_google_0093.jpg",
+    "train:corn_gray_leaf_spot_google_0096.jpg",
+    "train:tomato_late_blight_google_0157.jpg",
+    "train:tomato_leaf_mold_161.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0013.jpg",
+    "train:corn_rust_48.jpg",
+    "train:corn_rust_google_0137.jpg",
+    "train:tomato_leaf_mold_48.jpg",
+    "train:tomato_late_blight_3.jpg",
+    "train:tomato_early_blight_210.jpg",
+    "train:corn_northern_leaf_blight_41.jpg",
+    "train:tomato_septoria_leaf_spot_google_0156.jpg",
+    "train:tomato_leaf_mold_136.jpg",
+    "train:corn_northern_leaf_blight_google_0072.jpg",
+    "train:tomato_yellow_leaf_curl_virus_10.jpg",
+    "train:tomato_early_blight_google_0093.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0150.jpg",
+    "train:tomato_late_blight_220.jpg",
+    "train:tomato_leaf_mold_166.jpg",
+    "train:corn_gray_leaf_spot_google_0230.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0012.jpg",
+    "train:tomato_mosaic_virus_google_0063.jpg",
+    "train:corn_rust_google_0220.jpg",
+    "train:tomato_yellow_leaf_curl_virus_24.jpg",
+    "train:tomato_leaf_mold_174.jpg",
+    "train:corn_rust_5.jpg",
+    "train:corn_rust_7.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0254.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0005.jpg",
+    "train:tomato_leaf_mold_152.jpg",
+    "train:tomato_bacterial_leaf_spot_169.jpg",
+    "train:corn_rust_57.jpg",
+    "train:corn_gray_leaf_spot_google_0152.jpg",
+    "train:tomato_bacterial_leaf_spot_198.jpg",
+    "train:corn_rust_87.jpg",
+    "train:corn_gray_leaf_spot_google_0055.jpg",
+    "train:corn_rust_46.jpg",
+    "train:corn_northern_leaf_blight_google_0132.jpg",
+    "train:tomato_late_blight_5.jpg",
+    "train:tomato_late_blight_107.jpg",
+    "train:tomato_late_blight_google_0013.jpg",
+    "train:corn_gray_leaf_spot_google_0001.jpg",
+    "train:tomato_septoria_leaf_spot_google_0069.jpg",
+    "train:tomato_mosaic_virus_112.jpg",
+    "train:corn_rust_google_0006.jpg",
+    "train:tomato_leaf_mold_181.jpg",
+    "train:corn_northern_leaf_blight_91.jpg",
+    "train:tomato_early_blight_216.jpg",
+    "train:corn_northern_leaf_blight_23.jpg",
+    "train:tomato_septoria_leaf_spot_77.jpg",
+    "train:tomato_mosaic_virus_google_0106.jpg",
+    "train:tomato_late_blight_217.jpg",
+    "train:tomato_bacterial_leaf_spot_184.jpg",
+    "train:tomato_bacterial_leaf_spot_8.jpg",
+    "train:tomato_septoria_leaf_spot_google_0195.jpg",
+    "train:tomato_septoria_leaf_spot_google_0039.jpg",
+    "train:tomato_late_blight_170.jpg",
+    "train:tomato_septoria_leaf_spot_google_0005.jpg",
+    "train:corn_gray_leaf_spot_google_0102.jpg",
+    "train:tomato_yellow_leaf_curl_virus_78.jpg",
+    "train:tomato_leaf_mold_211.jpg",
+    "train:tomato_late_blight_google_0262.jpg",
+    "train:corn_rust_google_0058.jpg",
+    "train:corn_rust_google_0107.jpg",
+    "train:tomato_septoria_leaf_spot_28.jpg",
+    "train:tomato_septoria_leaf_spot_google_0078.jpg",
+    "train:tomato_bacterial_leaf_spot_51.jpg",
+    "train:tomato_early_blight_google_0305.jpg",
+    "train:tomato_septoria_leaf_spot_google_0010.jpg",
+    "train:tomato_late_blight_google_0189.jpg",
+    "train:tomato_bacterial_leaf_spot_77.jpg",
+    "train:tomato_leaf_mold_google_0122.jpg",
+    "train:tomato_septoria_leaf_spot_google_0001.jpg",
+    "train:tomato_early_blight_google_0246.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0147.jpg",
+    "train:corn_rust_google_0092.jpg",
+    "train:tomato_late_blight_google_0077.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0033.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0144.jpg",
+    "train:tomato_leaf_mold_89.jpg",
+    "train:tomato_leaf_mold_google_0006.jpg",
+    "train:tomato_septoria_leaf_spot_google_0097.jpg",
+    "train:tomato_septoria_leaf_spot_241.jpg",
+    "train:corn_gray_leaf_spot_google_0003.jpg",
+    "train:tomato_leaf_mold_224.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0061.jpg",
+    "train:corn_northern_leaf_blight_google_0094.jpg",
+    "train:tomato_bacterial_leaf_spot_6.jpg",
+    "train:tomato_early_blight_179.jpg",
+    "train:corn_gray_leaf_spot_google_0076.jpg",
+    "train:tomato_early_blight_6.jpg",
+    "train:tomato_late_blight_google_0021.jpg",
+    "train:tomato_early_blight_google_0071.jpg",
+    "train:tomato_bacterial_leaf_spot_175.jpg",
+    "train:tomato_early_blight_43.jpg",
+    "train:tomato_septoria_leaf_spot_13.jpg",
+    "train:tomato_early_blight_67.jpg",
+    "train:tomato_late_blight_4.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0050.jpg",
+    "train:tomato_septoria_leaf_spot_7.jpg",
+    "train:tomato_late_blight_google_0043.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0111.jpg",
+    "train:tomato_yellow_leaf_curl_virus_23.jpg",
+    "train:tomato_septoria_leaf_spot_google_0058.jpg",
+    "train:tomato_septoria_leaf_spot_google_0149.jpg",
+    "train:tomato_leaf_mold_google_0129.jpg",
+    "train:tomato_early_blight_google_0040.jpg",
+    "train:tomato_mosaic_virus_google_0092.jpg",
+    "train:corn_gray_leaf_spot_google_0011.jpg",
+    "train:corn_gray_leaf_spot_google_0086.jpg",
+    "train:tomato_bacterial_leaf_spot_7.jpg",
+    "train:corn_rust_google_0088.jpg",
+    "train:corn_northern_leaf_blight_google_0126.jpg",
+    "train:tomato_early_blight_29.jpg",
+    "train:tomato_mosaic_virus_184.jpg",
+    "train:tomato_leaf_mold_195.jpg",
+    "train:corn_gray_leaf_spot_google_0122.jpg",
+    "train:corn_northern_leaf_blight_google_0175.jpg",
+    "train:tomato_leaf_mold_41.jpg",
+    "train:tomato_leaf_mold_45.jpg",
+    "train:tomato_septoria_leaf_spot_32.jpg",
+    "train:tomato_septoria_leaf_spot_google_0043.jpg",
+    "train:tomato_bacterial_leaf_spot_36.jpg",
+    "train:tomato_septoria_leaf_spot_24.jpg",
+    "train:corn_northern_leaf_blight_50.jpg",
+    "train:corn_northern_leaf_blight_10.jpg",
+    "train:corn_northern_leaf_blight_google_0121.jpg",
+    "train:corn_gray_leaf_spot_google_0084.jpg",
+    "train:corn_rust_19.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0315.jpg",
+    "train:tomato_early_blight_google_0211.jpg",
+    "train:corn_gray_leaf_spot_google_0094.jpg",
+    "train:tomato_early_blight_193.jpg",
+    "train:tomato_late_blight_203.jpg",
+    "train:corn_rust_google_0027.jpg",
+    "train:tomato_septoria_leaf_spot_google_0014.jpg",
+    "train:tomato_septoria_leaf_spot_google_0020.jpg",
+    "train:corn_rust_google_0157.jpg",
+    "train:tomato_leaf_mold_210.jpg",
+    "train:tomato_mosaic_virus_28.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0034.jpg",
+    "train:tomato_early_blight_google_0179.jpg",
+    "train:tomato_late_blight_google_0091.jpg",
+    "train:tomato_leaf_mold_262.jpg",
+    "train:tomato_septoria_leaf_spot_google_0068.jpg",
+    "train:tomato_septoria_leaf_spot_google_0030.jpg",
+    "train:tomato_late_blight_16.jpg",
+    "train:tomato_early_blight_google_0271.jpg",
+    "train:tomato_bacterial_leaf_spot_33.jpg",
+    "train:corn_northern_leaf_blight_google_0031.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0338.jpg",
+    "train:tomato_late_blight_google_0085.jpg",
+    "train:tomato_yellow_leaf_curl_virus_149.jpg",
+    "train:corn_northern_leaf_blight_google_0090.jpg",
+    "train:corn_rust_18.jpg",
+    "train:tomato_leaf_mold_88.jpg",
+    "train:tomato_septoria_leaf_spot_google_0000.jpg",
+    "train:tomato_late_blight_179.jpg",
+    "train:tomato_early_blight_25.jpg",
+    "train:tomato_septoria_leaf_spot_174.jpg",
+    "train:tomato_early_blight_182.jpg",
+    "train:corn_northern_leaf_blight_google_0038.jpg",
+    "train:tomato_mosaic_virus_249.jpg",
+    "train:tomato_early_blight_55.jpg",
+    "train:corn_northern_leaf_blight_95.jpg",
+    "train:tomato_bacterial_leaf_spot_18.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0068.jpg",
+    "train:corn_northern_leaf_blight_google_0169.jpg",
+    "train:tomato_late_blight_google_0263.jpg",
+    "train:tomato_leaf_mold_266.jpg",
+    "train:corn_gray_leaf_spot_google_0144.jpg",
+    "train:corn_northern_leaf_blight_12.jpg",
+    "train:corn_gray_leaf_spot_google_0157.jpg",
+    "train:tomato_septoria_leaf_spot_37.jpg",
+    "train:tomato_leaf_mold_215.jpg",
+    "train:tomato_septoria_leaf_spot_google_0036.jpg",
+    "train:tomato_late_blight_google_0271.jpg",
+    "train:tomato_bacterial_leaf_spot_11.jpg",
+    "train:tomato_late_blight_13.jpg",
+    "train:tomato_mosaic_virus_154.jpg",
+    "train:tomato_yellow_leaf_curl_virus_13.jpg",
+    "train:tomato_bacterial_leaf_spot_122.jpg",
+    "train:tomato_septoria_leaf_spot_49.jpg",
+    "train:corn_northern_leaf_blight_54.jpg",
+    "train:tomato_late_blight_189.jpg",
+    "train:corn_northern_leaf_blight_7.jpg",
+    "train:tomato_leaf_mold_20.jpg",
+    "train:tomato_yellow_leaf_curl_virus_2.jpg",
+    "train:tomato_late_blight_google_0244.jpg",
+    "train:tomato_late_blight_166.jpg",
+    "train:tomato_septoria_leaf_spot_google_0098.jpg",
+    "train:tomato_septoria_leaf_spot_google_0132.jpg",
+    "train:tomato_yellow_leaf_curl_virus_37.jpg",
+    "train:corn_northern_leaf_blight_google_0019.jpg",
+    "train:corn_rust_99.jpg",
+    "train:tomato_late_blight_google_0188.jpg",
+    "train:tomato_late_blight_google_0134.jpg",
+    "train:corn_rust_13.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0036.jpg",
+    "train:tomato_mosaic_virus_173.jpg",
+    "train:tomato_bacterial_leaf_spot_64.jpg",
+    "train:corn_gray_leaf_spot_google_0033.jpg",
+    "train:tomato_yellow_leaf_curl_virus_25.jpg",
+    "train:tomato_late_blight_7.jpg",
+    "train:tomato_septoria_leaf_spot_google_0038.jpg",
+    "train:tomato_late_blight_171.jpg",
+    "train:tomato_late_blight_234.jpg",
+    "train:corn_gray_leaf_spot_google_0000.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0172.jpg",
+    "train:corn_northern_leaf_blight_42.jpg",
+    "train:tomato_mosaic_virus_32.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0037.jpg",
+    "train:tomato_leaf_mold_240.jpg",
+    "train:corn_rust_google_0020.jpg",
+    "train:tomato_mosaic_virus_24.jpg",
+    "train:corn_gray_leaf_spot_google_0023.jpg",
+    "train:tomato_late_blight_51.jpg",
+    "train:tomato_early_blight_google_0140.jpg",
+    "train:corn_rust_google_0165.jpg",
+    "train:corn_northern_leaf_blight_google_0109.jpg",
+    "train:tomato_leaf_mold_5.jpg",
+    "train:tomato_bacterial_leaf_spot_128.jpg",
+    "train:corn_northern_leaf_blight_google_0043.jpg",
+    "train:tomato_leaf_mold_google_0083.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0004.jpg",
+    "train:tomato_late_blight_83.jpg",
+    "train:corn_rust_google_0044.jpg",
+    "train:corn_northern_leaf_blight_8.jpg",
+    "train:tomato_early_blight_130.jpg",
+    "train:tomato_septoria_leaf_spot_google_0084.jpg",
+    "train:tomato_leaf_mold_137.jpg",
+    "train:tomato_late_blight_127.jpg",
+    "train:corn_northern_leaf_blight_88.jpg",
+    "train:tomato_leaf_mold_22.jpg",
+    "train:corn_gray_leaf_spot_google_0187.jpg",
+    "train:tomato_yellow_leaf_curl_virus_21.jpg",
+    "train:tomato_yellow_leaf_curl_virus_31.jpg",
+    "train:tomato_bacterial_leaf_spot_104.jpg",
+    "train:tomato_early_blight_183.jpg",
+    "train:tomato_leaf_mold_173.jpg",
+    "train:tomato_late_blight_130.jpg",
+    "train:corn_northern_leaf_blight_16.jpg",
+    "train:tomato_bacterial_leaf_spot_81.jpg",
+    "train:tomato_mosaic_virus_147.jpg",
+    "train:tomato_leaf_mold_13.jpg",
+    "train:corn_gray_leaf_spot_google_0034.jpg",
+    "train:tomato_leaf_mold_216.jpg",
+    "train:tomato_yellow_leaf_curl_virus_19.jpg",
+    "train:tomato_septoria_leaf_spot_google_0050.jpg",
+    "train:corn_gray_leaf_spot_google_0186.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0021.jpg",
+    "train:tomato_early_blight_google_0397.jpg",
+    "train:corn_gray_leaf_spot_google_0005.jpg",
+    "train:corn_gray_leaf_spot_30.jpg",
+    "train:corn_gray_leaf_spot_google_0067.jpg",
+    "train:tomato_bacterial_leaf_spot_4.jpg",
+    "train:tomato_leaf_mold_204.jpg",
+    "train:tomato_mosaic_virus_117.jpg",
+    "train:corn_northern_leaf_blight_1.jpg",
+    "train:corn_gray_leaf_spot_google_0149.jpg",
+    "train:corn_gray_leaf_spot_google_0090.jpg",
+    "train:corn_rust_google_0066.jpg",
+    "train:tomato_mosaic_virus_google_0093.jpg",
+    "train:tomato_bacterial_leaf_spot_16.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0096.jpg",
+    "train:corn_rust_36.jpg",
+    "train:corn_rust_google_0207.jpg",
+    "train:corn_rust_google_0103.jpg",
+    "train:tomato_late_blight_190.jpg",
+    "train:corn_gray_leaf_spot_5.jpg",
+    "train:tomato_leaf_mold_170.jpg",
+    "train:tomato_septoria_leaf_spot_google_0059.jpg",
+    "train:tomato_yellow_leaf_curl_virus_51.jpg",
+    "train:tomato_septoria_leaf_spot_google_0158.jpg",
+    "train:corn_northern_leaf_blight_google_0079.jpg",
+    "train:tomato_late_blight_198.jpg",
+    "train:tomato_yellow_leaf_curl_virus_5.jpg",
+    "train:tomato_leaf_mold_60.jpg",
+    "train:tomato_septoria_leaf_spot_155.jpg",
+    "train:corn_rust_google_0049.jpg",
+    "train:tomato_leaf_mold_30.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0324.jpg",
+    "train:tomato_leaf_mold_18.jpg",
+    "train:corn_gray_leaf_spot_61.jpg",
+    "train:corn_northern_leaf_blight_47.jpg",
+    "train:tomato_leaf_mold_155.jpg",
+    "train:tomato_septoria_leaf_spot_google_0037.jpg",
+    "train:corn_rust_17.jpg",
+    "train:tomato_mosaic_virus_132.jpg",
+    "train:corn_rust_62.jpg",
+    "train:corn_northern_leaf_blight_google_0005.jpg",
+    "train:corn_gray_leaf_spot_google_0147.jpg",
+    "train:corn_northern_leaf_blight_43.jpg",
+    "train:tomato_late_blight_google_0220.jpg",
+    "train:tomato_early_blight_google_0021.jpg",
+    "train:tomato_early_blight_google_0015.jpg",
+    "train:tomato_leaf_mold_google_0277.jpg",
+    "train:corn_gray_leaf_spot_google_0051.jpg",
+    "train:tomato_late_blight_google_0194.jpg",
+    "train:tomato_yellow_leaf_curl_virus_162.jpg",
+    "train:tomato_yellow_leaf_curl_virus_152.jpg",
+    "train:tomato_late_blight_56.jpg",
+    "train:tomato_yellow_leaf_curl_virus_69.jpg",
+    "train:tomato_bacterial_leaf_spot_76.jpg",
+    "train:tomato_bacterial_leaf_spot_24.jpg",
+    "train:tomato_late_blight_81.jpg",
+    "train:corn_rust_google_0160.jpg",
+    "train:tomato_late_blight_google_0066.jpg",
+    "train:tomato_early_blight_219.jpg",
+    "train:tomato_late_blight_google_0092.jpg",
+    "train:tomato_bacterial_leaf_spot_65.jpg",
+    "train:corn_gray_leaf_spot_google_0087.jpg",
+    "train:tomato_yellow_leaf_curl_virus_45.jpg",
+    "train:corn_rust_google_0003.jpg",
+    "train:tomato_leaf_mold_140.jpg",
+    "train:corn_rust_google_0046.jpg",
+    "train:tomato_bacterial_leaf_spot_44.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0066.jpg",
+    "train:tomato_bacterial_leaf_spot_15.jpg",
+    "train:tomato_mosaic_virus_google_0073.jpg",
+    "train:tomato_late_blight_175.jpg",
+    "train:corn_rust_51.jpg",
+    "train:corn_northern_leaf_blight_56.jpg",
+    "train:tomato_early_blight_google_0386.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0027.jpg",
+    "train:corn_northern_leaf_blight_google_0044.jpg",
+    "train:corn_northern_leaf_blight_4.jpg",
+    "train:corn_northern_leaf_blight_105.jpg",
+    "train:tomato_septoria_leaf_spot_google_0065.jpg",
+    "train:corn_northern_leaf_blight_google_0011.jpg",
+    "train:tomato_septoria_leaf_spot_25.jpg",
+    "train:corn_gray_leaf_spot_google_0006.jpg",
+    "train:tomato_mosaic_virus_125.jpg",
+    "train:corn_rust_77.jpg",
+    "train:tomato_early_blight_google_0149.jpg",
+    "train:corn_northern_leaf_blight_google_0017.jpg",
+    "train:corn_northern_leaf_blight_google_0163.jpg",
+    "train:tomato_yellow_leaf_curl_virus_8.jpg",
+    "train:tomato_bacterial_leaf_spot_80.jpg",
+    "train:tomato_septoria_leaf_spot_5.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0095.jpg",
+    "train:tomato_bacterial_leaf_spot_57.jpg",
+    "train:corn_northern_leaf_blight_40.jpg",
+    "train:corn_northern_leaf_blight_19.jpg",
+    "train:corn_rust_google_0105.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0048.jpg",
+    "train:corn_rust_google_0096.jpg",
+    "train:tomato_leaf_mold_184.jpg",
+    "train:corn_gray_leaf_spot_google_0140.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0113.jpg",
+    "train:tomato_mosaic_virus_230.jpg",
+    "train:tomato_leaf_mold_209.jpg",
+    "train:tomato_early_blight_google_0117.jpg",
+    "train:tomato_early_blight_21.jpg",
+    "train:tomato_bacterial_leaf_spot_10.jpg",
+    "train:tomato_mosaic_virus_google_0009.jpg",
+    "train:tomato_yellow_leaf_curl_virus_27.jpg",
+    "train:tomato_early_blight_google_0013.jpg",
+    "train:corn_gray_leaf_spot_google_0068.jpg",
+    "train:tomato_early_blight_120.jpg",
+    "train:tomato_mosaic_virus_152.jpg",
+    "train:corn_rust_google_0179.jpg",
+    "train:tomato_septoria_leaf_spot_88.jpg",
+    "train:tomato_septoria_leaf_spot_google_0141.jpg",
+    "train:tomato_early_blight_google_0347.jpg",
+    "train:tomato_septoria_leaf_spot_34.jpg",
+    "train:corn_gray_leaf_spot_65.jpg",
+    "train:tomato_mosaic_virus_5.jpg",
+    "train:tomato_leaf_mold_21.jpg",
+    "train:tomato_septoria_leaf_spot_16.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0040.jpg",
+    "train:corn_gray_leaf_spot_google_0007.jpg",
+    "train:corn_northern_leaf_blight_45.jpg",
+    "train:corn_northern_leaf_blight_29.jpg",
+    "train:corn_rust_google_0123.jpg",
+    "train:tomato_early_blight_137.jpg",
+    "train:corn_gray_leaf_spot_google_0002.jpg",
+    "train:tomato_early_blight_google_0200.jpg",
+    "train:corn_northern_leaf_blight_google_0024.jpg",
+    "train:corn_rust_54.jpg",
+    "train:tomato_mosaic_virus_4.jpg",
+    "train:tomato_early_blight_google_0077.jpg",
+    "train:corn_rust_google_0061.jpg",
+    "train:tomato_septoria_leaf_spot_4.jpg",
+    "train:corn_northern_leaf_blight_google_0036.jpg",
+    "train:tomato_leaf_mold_172.jpg",
+    "train:corn_northern_leaf_blight_google_0114.jpg",
+    "train:tomato_early_blight_google_0103.jpg",
+    "train:tomato_mosaic_virus_228.jpg",
+    "train:tomato_mosaic_virus_35.jpg",
+    "train:corn_rust_google_0149.jpg",
+    "train:tomato_early_blight_google_0178.jpg",
+    "train:tomato_late_blight_163.jpg",
+    "train:tomato_leaf_mold_47.jpg",
+    "train:tomato_early_blight_google_0099.jpg",
+    "train:tomato_early_blight_google_0181.jpg",
+    "train:corn_rust_40.jpg",
+    "train:corn_gray_leaf_spot_google_0206.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0000.jpg",
+    "train:tomato_late_blight_6.jpg",
+    "train:tomato_early_blight_google_0032.jpg",
+    "train:tomato_early_blight_86.jpg",
+    "train:corn_northern_leaf_blight_google_0048.jpg",
+    "train:tomato_early_blight_178.jpg",
+    "train:tomato_late_blight_173.jpg",
+    "train:tomato_early_blight_127.jpg",
+    "train:corn_rust_google_0091.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0001.jpg",
+    "train:tomato_leaf_mold_207.jpg",
+    "train:tomato_septoria_leaf_spot_google_0224.jpg",
+    "train:tomato_mosaic_virus_23.jpg",
+    "train:tomato_early_blight_google_0143.jpg",
+    "train:tomato_septoria_leaf_spot_google_0153.jpg",
+    "train:corn_rust_google_0087.jpg",
+    "train:tomato_bacterial_leaf_spot_5.jpg",
+    "train:tomato_leaf_mold_227.jpg",
+    "train:tomato_late_blight_36.jpg",
+    "train:tomato_late_blight_google_0206.jpg",
+    "train:tomato_early_blight_13.jpg",
+    "train:corn_gray_leaf_spot_google_0101.jpg",
+    "train:corn_rust_google_0161.jpg",
+    "train:tomato_late_blight_168.jpg",
+    "train:tomato_late_blight_122.jpg",
+    "train:tomato_early_blight_google_0101.jpg",
+    "train:tomato_bacterial_leaf_spot_147.jpg",
+    "train:corn_rust_google_0197.jpg",
+    "train:corn_northern_leaf_blight_google_0027.jpg",
+    "train:corn_northern_leaf_blight_google_0057.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0060.jpg",
+    "train:tomato_yellow_leaf_curl_virus_7.jpg",
+    "train:tomato_late_blight_57.jpg",
+    "train:tomato_bacterial_leaf_spot_102.jpg",
+    "train:corn_gray_leaf_spot_google_0049.jpg",
+    "train:corn_rust_59.jpg",
+    "train:tomato_leaf_mold_77.jpg",
+    "train:corn_northern_leaf_blight_66.jpg",
+    "train:tomato_leaf_mold_38.jpg",
+    "train:tomato_bacterial_leaf_spot_17.jpg",
+    "train:corn_rust_google_0002.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0075.jpg",
+    "train:corn_northern_leaf_blight_48.jpg",
+    "train:tomato_bacterial_leaf_spot_42.jpg",
+    "train:tomato_yellow_leaf_curl_virus_12.jpg",
+    "train:tomato_early_blight_google_0053.jpg",
+    "train:tomato_bacterial_leaf_spot_1.jpg",
+    "train:corn_gray_leaf_spot_68.jpg",
+    "train:corn_rust_google_0084.jpg",
+    "train:tomato_late_blight_44.jpg",
+    "train:tomato_septoria_leaf_spot_google_0155.jpg",
+    "train:tomato_septoria_leaf_spot_google_0012.jpg",
+    "train:corn_gray_leaf_spot_49.jpg",
+    "train:corn_gray_leaf_spot_1.jpg",
+    "train:tomato_septoria_leaf_spot_google_0007.jpg",
+    "train:corn_rust_google_0072.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0077.jpg",
+    "train:tomato_bacterial_leaf_spot_153.jpg",
+    "train:corn_gray_leaf_spot_google_0117.jpg",
+    "train:corn_rust_20.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0139.jpg",
+    "train:tomato_septoria_leaf_spot_google_0042.jpg",
+    "train:tomato_early_blight_19.jpg",
+    "train:tomato_early_blight_212.jpg",
+    "train:tomato_leaf_mold_94.jpg",
+    "train:tomato_early_blight_google_0139.jpg",
+    "train:corn_rust_google_0148.jpg",
+    "train:corn_rust_google_0113.jpg",
+    "train:corn_rust_9.jpg"
+  ],
+  "xai_ids": [
+    "train:tomato_leaf_mold_217.jpg",
+    "train:corn_gray_leaf_spot_google_0088.jpg",
+    "train:corn_rust_13.jpg",
+    "train:corn_northern_leaf_blight_google_0175.jpg",
+    "train:tomato_bacterial_leaf_spot_10.jpg",
+    "train:tomato_early_blight_127.jpg",
+    "train:tomato_mosaic_virus_4.jpg",
+    "train:tomato_late_blight_google_0085.jpg",
+    "train:tomato_late_blight_166.jpg",
+    "train:tomato_septoria_leaf_spot_34.jpg",
+    "train:tomato_septoria_leaf_spot_google_0065.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0012.jpg",
+    "train:tomato_septoria_leaf_spot_google_0093.jpg",
+    "train:corn_northern_leaf_blight_google_0094.jpg",
+    "train:tomato_early_blight_google_0077.jpg",
+    "train:corn_rust_5.jpg",
+    "train:tomato_late_blight_google_0206.jpg",
+    "train:tomato_mosaic_virus_154.jpg",
+    "train:tomato_leaf_mold_71.jpg",
+    "train:tomato_bacterial_leaf_spot_44.jpg",
+    "train:tomato_early_blight_21.jpg",
+    "train:corn_rust_google_0197.jpg",
+    "train:tomato_mosaic_virus_24.jpg",
+    "train:corn_gray_leaf_spot_google_0033.jpg",
+    "train:corn_gray_leaf_spot_google_0151.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0095.jpg",
+    "train:corn_northern_leaf_blight_google_0121.jpg",
+    "train:tomato_septoria_leaf_spot_google_0039.jpg",
+    "train:corn_northern_leaf_blight_8.jpg",
+    "train:tomato_septoria_leaf_spot_77.jpg",
+    "train:tomato_mosaic_virus_173.jpg",
+    "train:tomato_late_blight_google_0157.jpg",
+    "train:tomato_early_blight_google_0211.jpg",
+    "train:corn_gray_leaf_spot_google_0001.jpg",
+    "train:tomato_early_blight_google_0139.jpg",
+    "train:tomato_bacterial_leaf_spot_24.jpg",
+    "train:tomato_late_blight_83.jpg",
+    "train:tomato_yellow_leaf_curl_virus_69.jpg",
+    "train:corn_northern_leaf_blight_google_0031.jpg",
+    "train:tomato_late_blight_google_0101.jpg",
+    "train:tomato_leaf_mold_18.jpg",
+    "train:corn_gray_leaf_spot_google_0051.jpg",
+    "train:corn_rust_google_0113.jpg",
+    "train:tomato_bacterial_leaf_spot_128.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0139.jpg",
+    "train:tomato_late_blight_170.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0060.jpg",
+    "train:tomato_septoria_leaf_spot_google_0195.jpg",
+    "train:tomato_mosaic_virus_249.jpg",
+    "train:tomato_bacterial_leaf_spot_8.jpg",
+    "train:tomato_early_blight_google_0143.jpg",
+    "train:tomato_early_blight_google_0246.jpg",
+    "train:corn_gray_leaf_spot_google_0094.jpg",
+    "train:corn_northern_leaf_blight_google_0126.jpg",
+    "train:corn_northern_leaf_blight_45.jpg",
+    "train:tomato_mosaic_virus_125.jpg",
+    "train:tomato_leaf_mold_143.jpg",
+    "train:tomato_leaf_mold_266.jpg",
+    "train:corn_gray_leaf_spot_google_0186.jpg",
+    "train:corn_northern_leaf_blight_56.jpg",
+    "train:tomato_yellow_leaf_curl_virus_25.jpg",
+    "train:tomato_septoria_leaf_spot_google_0038.jpg",
+    "train:tomato_late_blight_220.jpg",
+    "train:corn_rust_87.jpg",
+    "train:corn_rust_google_0084.jpg",
+    "train:tomato_leaf_mold_google_0006.jpg",
+    "train:tomato_septoria_leaf_spot_google_0036.jpg",
+    "train:corn_gray_leaf_spot_google_0003.jpg",
+    "train:tomato_mosaic_virus_230.jpg",
+    "train:tomato_bacterial_leaf_spot_102.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0048.jpg",
+    "train:tomato_yellow_leaf_curl_virus_28.jpg",
+    "train:corn_gray_leaf_spot_google_0122.jpg",
+    "train:corn_rust_36.jpg",
+    "train:tomato_leaf_mold_google_0129.jpg",
+    "train:tomato_early_blight_219.jpg",
+    "train:tomato_yellow_leaf_curl_virus_12.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0147.jpg",
+    "train:corn_rust_google_0044.jpg",
+    "train:tomato_late_blight_163.jpg",
+    "train:corn_northern_leaf_blight_google_0132.jpg",
+    "train:corn_gray_leaf_spot_61.jpg",
+    "train:tomato_leaf_mold_21.jpg",
+    "train:tomato_mosaic_virus_5.jpg",
+    "train:corn_northern_leaf_blight_google_0036.jpg",
+    "train:tomato_early_blight_google_0386.jpg",
+    "train:tomato_yellow_leaf_curl_virus_google_0013.jpg",
+    "train:tomato_early_blight_google_0140.jpg",
+    "train:corn_rust_google_0046.jpg",
+    "train:tomato_bacterial_leaf_spot_google_0000.jpg",
+    "train:tomato_mosaic_virus_32.jpg",
+    "train:tomato_septoria_leaf_spot_google_0132.jpg",
+    "train:tomato_leaf_mold_211.jpg",
+    "train:corn_rust_19.jpg",
+    "train:tomato_mosaic_virus_google_0063.jpg",
+    "train:tomato_bacterial_leaf_spot_1.jpg",
+    "train:tomato_yellow_leaf_curl_virus_152.jpg",
+    "train:corn_gray_leaf_spot_30.jpg",
+    "train:tomato_early_blight_86.jpg",
+    "train:tomato_septoria_leaf_spot_google_0224.jpg",
+    "train:corn_rust_57.jpg",
+    "train:tomato_septoria_leaf_spot_49.jpg",
+    "train:tomato_late_blight_107.jpg",
+    "train:corn_gray_leaf_spot_49.jpg",
+    "train:tomato_mosaic_virus_google_0073.jpg",
+    "train:tomato_leaf_mold_47.jpg",
+    "train:tomato_bacterial_leaf_spot_4.jpg",
+    "train:tomato_late_blight_189.jpg",
+    "train:tomato_bacterial_leaf_spot_15.jpg",
+    "train:corn_northern_leaf_blight_google_0114.jpg",
+    "train:tomato_septoria_leaf_spot_google_0156.jpg",
+    "train:corn_rust_35.jpg",
+    "train:tomato_leaf_mold_210.jpg",
+    "train:tomato_early_blight_120.jpg",
+    "train:corn_northern_leaf_blight_42.jpg",
+    "train:tomato_late_blight_179.jpg",
+    "train:tomato_late_blight_7.jpg",
+    "train:corn_gray_leaf_spot_33.jpg",
+    "train:tomato_yellow_leaf_curl_virus_27.jpg",
+    "train:corn_northern_leaf_blight_google_0005.jpg",
+    "train:tomato_leaf_mold_152.jpg",
+    "train:tomato_leaf_mold_88.jpg",
+    "train:tomato_mosaic_virus_184.jpg",
+    "train:tomato_early_blight_212.jpg",
+    "train:tomato_bacterial_leaf_spot_7.jpg",
+    "train:corn_rust_google_0087.jpg",
+    "train:tomato_bacterial_leaf_spot_127.jpg",
+    "train:tomato_mosaic_virus_23.jpg"
+  ],
+  "batch": 4,
+  "cam_batch": 1,
+  "xai_target_policy": "fixed W32/A8 predicted class"
+}

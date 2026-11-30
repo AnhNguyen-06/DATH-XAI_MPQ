@@ -1,0 +1,2 @@
+# Preserve Colab's torch/torchvision/CUDA stack using colab_setup.py constraints.
+-r requirements-common.txt

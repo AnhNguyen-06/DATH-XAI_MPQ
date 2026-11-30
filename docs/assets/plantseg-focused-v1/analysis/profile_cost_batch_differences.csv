@@ -1,0 +1,7 @@
+train_seed,metric,maximum_absolute_difference_vs_b32
+42,accuracy_drop,0.005859375
+42,xai_drift,0.0
+43,accuracy_drop,0.009765625
+43,xai_drift,0.0
+44,accuracy_drop,0.0078125
+44,xai_drift,0.0

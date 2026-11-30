@@ -1,0 +1,262 @@
+{
+  "signature": "9a3a668cc9a91126296f7f1334e4490b000ba08e08890cc7c01f0f0f66b191c2",
+  "scales": {
+    "conv_stem": {
+      "scale": 0.018658447265625,
+      "zero_point": 114
+    },
+    "blocks.0.0.conv_dw": {
+      "scale": 0.19103317272429374,
+      "zero_point": 2
+    },
+    "blocks.0.0.conv_pw": {
+      "scale": 0.30692626354741115,
+      "zero_point": 0
+    },
+    "blocks.1.0.conv_pw": {
+      "scale": 0.30425942364860986,
+      "zero_point": 77
+    },
+    "blocks.1.0.conv_dw": {
+      "scale": 0.29554224949257046,
+      "zero_point": 0
+    },
+    "blocks.1.0.conv_pwl": {
+      "scale": 0.37079629337086395,
+      "zero_point": 0
+    },
+    "blocks.1.1.conv_pw": {
+      "scale": 0.7647766412473193,
+      "zero_point": 129
+    },
+    "blocks.1.1.conv_dw": {
+      "scale": 0.14903114169251686,
+      "zero_point": 0
+    },
+    "blocks.1.1.conv_pwl": {
+      "scale": 0.1855032528147978,
+      "zero_point": 0
+    },
+    "blocks.2.0.conv_pw": {
+      "scale": 0.8237621232575061,
+      "zero_point": 114
+    },
+    "blocks.2.0.conv_dw": {
+      "scale": 0.18593763463637408,
+      "zero_point": 0
+    },
+    "blocks.2.0.se.conv_reduce": {
+      "scale": 0.1136196959252451,
+      "zero_point": 0
+    },
+    "blocks.2.0.se.conv_expand": {
+      "scale": 0.08712464126886106,
+      "zero_point": 0
+    },
+    "blocks.2.0.conv_pwl": {
+      "scale": 0.6384998994715073,
+      "zero_point": 0
+    },
+    "blocks.2.1.conv_pw": {
+      "scale": 1.2837361653645833,
+      "zero_point": 132
+    },
+    "blocks.2.1.conv_dw": {
+      "scale": 0.10196003633386949,
+      "zero_point": 0
+    },
+    "blocks.2.1.se.conv_reduce": {
+      "scale": 0.045484486748190486,
+      "zero_point": 0
+    },
+    "blocks.2.1.se.conv_expand": {
+      "scale": 0.0379213482725854,
+      "zero_point": 0
+    },
+    "blocks.2.1.conv_pwl": {
+      "scale": 0.3143083460190717,
+      "zero_point": 0
+    },
+    "blocks.2.2.conv_pw": {
+      "scale": 3.000974049287684,
+      "zero_point": 132
+    },
+    "blocks.2.2.conv_dw": {
+      "scale": 0.13302347519818475,
+      "zero_point": 0
+    },
+    "blocks.2.2.se.conv_reduce": {
+      "scale": 0.01965500326717601,
+      "zero_point": 0
+    },
+    "blocks.2.2.se.conv_expand": {
+      "scale": 0.017251919765098423,
+      "zero_point": 0
+    },
+    "blocks.2.2.conv_pwl": {
+      "scale": 0.08670116499358532,
+      "zero_point": 0
+    },
+    "blocks.3.0.conv_pw": {
+      "scale": 3.1116361730238973,
+      "zero_point": 132
+    },
+    "blocks.3.0.conv_dw": {
+      "scale": 0.14531429526852627,
+      "zero_point": 3
+    },
+    "blocks.3.0.conv_pwl": {
+      "scale": 0.29834083120028176,
+      "zero_point": 1
+    },
+    "blocks.3.1.conv_pw": {
+      "scale": 1.2997515510110293,
+      "zero_point": 140
+    },
+    "blocks.3.1.conv_dw": {
+      "scale": 0.19720355774842058,
+      "zero_point": 2
+    },
+    "blocks.3.1.conv_pwl": {
+      "scale": 0.11576388501653484,
+      "zero_point": 3
+    },
+    "blocks.3.2.conv_pw": {
+      "scale": 1.9244036506204043,
+      "zero_point": 120
+    },
+    "blocks.3.2.conv_dw": {
+      "scale": 0.14020732816527873,
+      "zero_point": 3
+    },
+    "blocks.3.2.conv_pwl": {
+      "scale": 0.12277565014128591,
+      "zero_point": 3
+    },
+    "blocks.3.3.conv_pw": {
+      "scale": 1.7898291494332108,
+      "zero_point": 128
+    },
+    "blocks.3.3.conv_dw": {
+      "scale": 0.09315453335350635,
+      "zero_point": 4
+    },
+    "blocks.3.3.conv_pwl": {
+      "scale": 0.14853581458914514,
+      "zero_point": 3
+    },
+    "blocks.4.0.conv_pw": {
+      "scale": 2.2020767511106003,
+      "zero_point": 127
+    },
+    "blocks.4.0.conv_dw": {
+      "scale": 0.14940803389923246,
+      "zero_point": 3
+    },
+    "blocks.4.0.se.conv_reduce": {
+      "scale": 0.01933673842280519,
+      "zero_point": 19
+    },
+    "blocks.4.0.se.conv_expand": {
+      "scale": 0.017710010678160425,
+      "zero_point": 0
+    },
+    "blocks.4.0.conv_pwl": {
+      "scale": 0.10051240371722801,
+      "zero_point": 4
+    },
+    "blocks.4.1.conv_pw": {
+      "scale": 0.5058768627690334,
+      "zero_point": 112
+    },
+    "blocks.4.1.conv_dw": {
+      "scale": 0.11809154596983218,
+      "zero_point": 3
+    },
+    "blocks.4.1.se.conv_reduce": {
+      "scale": 0.01456454968919941,
+      "zero_point": 25
+    },
+    "blocks.4.1.se.conv_expand": {
+      "scale": 0.010092726875753964,
+      "zero_point": 0
+    },
+    "blocks.4.1.conv_pwl": {
+      "scale": 0.03135585434296552,
+      "zero_point": 12
+    },
+    "blocks.5.0.conv_pw": {
+      "scale": 0.48784410065295647,
+      "zero_point": 115
+    },
+    "blocks.5.0.conv_dw": {
+      "scale": 0.12695752323842516,
+      "zero_point": 3
+    },
+    "blocks.5.0.se.conv_reduce": {
+      "scale": 0.026426938234591017,
+      "zero_point": 14
+    },
+    "blocks.5.0.se.conv_expand": {
+      "scale": 0.02542906181485045,
+      "zero_point": 0
+    },
+    "blocks.5.0.conv_pwl": {
+      "scale": 0.09064409604259566,
+      "zero_point": 4
+    },
+    "blocks.5.1.conv_pw": {
+      "scale": 0.3689858829273897,
+      "zero_point": 116
+    },
+    "blocks.5.1.conv_dw": {
+      "scale": 0.07974025513611588,
+      "zero_point": 5
+    },
+    "blocks.5.1.se.conv_reduce": {
+      "scale": 0.05016714953908733,
+      "zero_point": 7
+    },
+    "blocks.5.1.se.conv_expand": {
+      "scale": 0.022157381095138252,
+      "zero_point": 0
+    },
+    "blocks.5.1.conv_pwl": {
+      "scale": 0.05292750515189825,
+      "zero_point": 6
+    },
+    "blocks.5.2.conv_pw": {
+      "scale": 0.3892368241852405,
+      "zero_point": 126
+    },
+    "blocks.5.2.conv_dw": {
+      "scale": 0.06941972632034152,
+      "zero_point": 5
+    },
+    "blocks.5.2.se.conv_reduce": {
+      "scale": 0.04449972054537605,
+      "zero_point": 8
+    },
+    "blocks.5.2.se.conv_expand": {
+      "scale": 0.021849463967715994,
+      "zero_point": 0
+    },
+    "blocks.5.2.conv_pwl": {
+      "scale": 0.05886451975972045,
+      "zero_point": 6
+    },
+    "blocks.6.0.conv": {
+      "scale": 0.4592361001407399,
+      "zero_point": 130
+    },
+    "conv_head": {
+      "scale": 0.028080081939697264,
+      "zero_point": 10
+    },
+    "classifier": {
+      "scale": 0.019540446529201432,
+      "zero_point": 19
+    }
+  },
+  "method": "shared FP32 ranges; calibration B32 fixed"
+}

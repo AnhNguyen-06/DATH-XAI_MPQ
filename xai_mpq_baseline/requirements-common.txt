@@ -1,0 +1,9 @@
+timm==1.0.22
+datasets==4.4.1
+quantus==0.6.0
+scipy>=1.14,<1.17
+numpy>=1.26,<2.4
+pulp==3.3.0
+matplotlib>=3.8,<3.11
+pillow>=10
+huggingface-hub>=0.34,<2

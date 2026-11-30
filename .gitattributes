@@ -1,0 +1,12 @@
+# Keep portable text files consistent across Windows, Linux and Colab.
+* text=auto
+*.py text eol=lf
+*.ipynb text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Experimental snapshots are byte-identical copies with recorded SHA256 hashes.
+# Disable line-ending conversion for their CSV/JSON/PNG and manifest files.
+docs/assets/** -text

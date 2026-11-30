@@ -1,0 +1,65 @@
+{
+  "original_artifacts_extracted": 3066,
+  "grid_rows": 105,
+  "grid_keys_unique": true,
+  "training_complete_seeds": [
+    42,
+    43,
+    44
+  ],
+  "full_profiles": 15,
+  "layers_per_profile": 64,
+  "classification_recomputations": 105,
+  "per_image_metric_recomputations": 1260,
+  "feasible_optimal_budget_plans": 75,
+  "unique_checkpoint_sha256": 3,
+  "cache_entries": 46,
+  "cache_reuse_markers": 134,
+  "batch_plan_changes": [
+    {
+      "train_seed": "42",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.65",
+      "distinct_plans": "2",
+      "accuracy_range": "0.005434811115264893"
+    },
+    {
+      "train_seed": "43",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.35",
+      "distinct_plans": "3",
+      "accuracy_range": "0.010869562625884996"
+    },
+    {
+      "train_seed": "43",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.50",
+      "distinct_plans": "3",
+      "accuracy_range": "0.02173912525177002"
+    },
+    {
+      "train_seed": "43",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.65",
+      "distinct_plans": "2",
+      "accuracy_range": "0.0"
+    },
+    {
+      "train_seed": "44",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.35",
+      "distinct_plans": "2",
+      "accuracy_range": "0.0"
+    },
+    {
+      "train_seed": "44",
+      "profile_seed": "42",
+      "method": "xai_aware_budget0.65",
+      "distinct_plans": "3",
+      "accuracy_range": "0.03260868787765503"
+    }
+  ],
+  "local_baseline_source_hashes_match": true,
+  "raw_artifacts_modified": false,
+  "main_summary": "B32; equal weight for each of three independent training seeds; sample SD ddof=1"
+}

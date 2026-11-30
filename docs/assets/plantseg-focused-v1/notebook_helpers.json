@@ -1,0 +1,19 @@
+{
+  "safe_extract": "0c8e651b20bc9d9fb8e196be13fbaa5ca1d1ee8c5715f54070ce625c9ec36414",
+  "build_leaf_manifest": "2dd4e3ba9ab95c12f1d9e7af83d7420c670689a67c1620e25d03d5de05d1f9bc",
+  "study_data": "380b0d66bec04e4ab3e83342c4ae692e86c2c81f3abdd5c669023fa921d8679a",
+  "make_experiment": "e4de5f736c5ccbf1e93b3940eab125292fd22279e5bdd9014489ee9c7c561570",
+  "attach_model": "c4f65c7750724e9f699ff5067060af3fc426653b8f2b7432da33e0569753aeae",
+  "focused_profile": "9928b48ed4038b1aa5a1d71b0e87410bfdfa3c60da82dbac3ea087d7ba0b260b",
+  "focused_allocate": "d78da8f3215f2a372b37018ff2b814c0fb0cd3348080f4a6295efd3811c8ae51",
+  "roi_scores": "05564ab45a9a0efc1b91da6e828f83de91df5a77a28098565edd77dad00771bc",
+  "localization": "8db67bab1a1c127de00dde9d70e108a1b06f3d6e4ab8b619020ce306b25d3ab7",
+  "random_controls": "4bcc6fc7e69342633e78b1509b4d49cb2d08a403a5734e60d3fbc5829116135f",
+  "evaluate_cached": "fdde522c27aa65ecb3fc24676d8963e40a5353bc5146411008297b5b630aa55a",
+  "flatten_results": "68000958684e7bd1d91376a2485baa4bec215e5924296daae9c47a0df2484ed5",
+  "LeafSamples": {
+    "__init__": "800b6f7f41290d242002ff0222f55b2371f7e66931dcf73b84eb90deb1cf1fb6",
+    "__getitem__": "233f6159fd9bbf3b588e97b93e3ff06018f6ac23a309c36b3f259457068ff3f7",
+    "roi": "59c9dbd5f760f9f9658cdd43d80c63f0b6c0510ff0185a3eb8e2ee1d69e45de6"
+  }
+}

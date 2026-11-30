@@ -1,0 +1,88 @@
+# Private/local workspace: papers, drafts, full runs and generated bundles.
+/local/
+
+# Python environments and package/download caches (all local).
+.venv*/
+venv/
+env/
+.uv-cache/
+.hf-cache/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.test-*/
+.validation*/
+.ipynb_checkpoints/
+
+# Generated experiment data, checkpoints and export artifacts.
+runs/
+results/
+outputs/
+data/
+datasets/
+checkpoints/
+plantvillage_seed*/
+beans_seed*/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.safetensors
+*.parquet
+*.arrow
+*.npy
+*.npz
+*.pkl
+*.log
+
+# Papers, slides, literature review, manuscript and internal specifications.
+*.pdf
+*.ppt
+*.pptx
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+[Ll]iterature*
+THONG_NHAT_DINH_HUONG_*.md
+PHAN_HOI_VA_THONG_NHAT_*.md
+PAPER_OUTLINE.md
+METHODOLOGY.md
+BAO_CAO_*.md
+PHAN_TICH_*.md
+walkthrough.md
+HANDOFF_CONTEXT.md
+
+# Reviewed Markdown under docs/ is shared with the team, including plans/reports.
+# Papers and full run artifacts remain private; selected report assets live in docs/assets/.
+!/docs/**/*.md
+
+# Build/distribution files. Colab entry notebooks and source stay versioned.
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+build/
+dist/
+*.egg-info/
+
+# Machine-specific settings and credentials.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example

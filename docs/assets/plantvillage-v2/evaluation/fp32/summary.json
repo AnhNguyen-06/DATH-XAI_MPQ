@@ -1,0 +1,149 @@
+{
+  "method": "fp32",
+  "classification_accuracy": 0.9981614351272583,
+  "macro_f1": 0.9969806267213372,
+  "test_n": 10878,
+  "xai_n": 512,
+  "invalid_candidate_map_rate": 0.0,
+  "invalid_reference_map_rate": 0.0,
+  "estimated_bytes": 17100808,
+  "seconds": 187.60088987699964,
+  "cosine": {
+    "mean": 1.0000000079162419,
+    "ci95": [
+      1.0000000015104888,
+      1.0000000143190846
+    ],
+    "n_valid": 512
+  },
+  "cosine_both_correct": {
+    "mean": 1.000000008080001,
+    "ci95": [
+      1.000000001756522,
+      1.0000000144064074
+    ],
+    "n_valid": 509
+  },
+  "spearman": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 512
+  },
+  "spearman_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 509
+  },
+  "iou15": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 512
+  },
+  "iou15_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 509
+  },
+  "iou10": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 512
+  },
+  "iou10_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 509
+  },
+  "iou20": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 512
+  },
+  "iou20_both_correct": {
+    "mean": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ],
+    "n_valid": 509
+  },
+  "deletion_auc": {
+    "mean": 0.1946182895769467,
+    "ci95": [
+      0.18479102222404906,
+      0.20444988532174826
+    ],
+    "n_valid": 512
+  },
+  "deletion_auc_both_correct": {
+    "mean": 0.1953957999400446,
+    "ci95": [
+      0.18459409163324855,
+      0.20560250727397744
+    ],
+    "n_valid": 509
+  },
+  "insertion_auc": {
+    "mean": 0.3138373688385891,
+    "ci95": [
+      0.3004938444956158,
+      0.3279762619334538
+    ],
+    "n_valid": 512
+  },
+  "insertion_auc_both_correct": {
+    "mean": 0.3147502294530404,
+    "ci95": [
+      0.30150796456975687,
+      0.3282933528947054
+    ],
+    "n_valid": 509
+  },
+  "quantus_gini": {
+    "mean": 0.36765211411725335,
+    "ci95": [
+      0.3402564882012604,
+      0.39485465679700704
+    ],
+    "n_valid": 32
+  },
+  "quantus_avg_sensitivity": {
+    "mean": 0.018298075628990773,
+    "ci95": [
+      0.01658028387741069,
+      0.02055222580223926
+    ],
+    "n_valid": 32
+  },
+  "quantus_degenerate_perturbation_rate": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "n_valid": 32
+  },
+  "quantus_protocol": "per_image_seeded_degenerate_guard_v2",
+  "quantus_refresh_seconds": 14.082781993000026
+}

@@ -1,0 +1,46 @@
+{
+  "dataset": "plantseg",
+  "output_dir": "/content/drive/MyDrive/XAI_MPQ/runs/plantseg_focused_v1/train42_sample42/profile_b4",
+  "seed": 42,
+  "model_name": "mobilenetv3_large_100",
+  "image_size": 224,
+  "epochs": 10,
+  "train_batch": 32,
+  "calibration_batch": 32,
+  "eval_batch": 32,
+  "workers": 0,
+  "lr": 0.0005,
+  "calibration_size": 512,
+  "profile_xai_size": 128,
+  "test_xai_size": 128,
+  "quantus_size": 16,
+  "mprt_size": 100,
+  "hessian_probes": 4,
+  "activation_bits": 8,
+  "candidate_bits": [
+    2,
+    4,
+    8
+  ],
+  "profile_batch_sizes": [
+    16,
+    32,
+    64
+  ],
+  "budget_ratios": [
+    0.65,
+    0.5,
+    0.45,
+    0.4,
+    0.35
+  ],
+  "xai_weight": 0.5,
+  "topk": 0.15,
+  "curve_steps": 20,
+  "noise_samples": 10,
+  "noise_radius": 0.02,
+  "bootstrap_repeats": 1000,
+  "audit_duplicates": true,
+  "revision": null,
+  "device": "cuda"
+}

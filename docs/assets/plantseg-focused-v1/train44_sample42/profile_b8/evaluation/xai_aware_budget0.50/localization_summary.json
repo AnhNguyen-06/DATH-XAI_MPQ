@@ -1,0 +1,56 @@
+{
+  "relevance_mass": {
+    "mean": 0.2529293242915529,
+    "ci95": [
+      0.215191250611438,
+      0.2904335055569534
+    ],
+    "n_valid": 128
+  },
+  "pointing_game": {
+    "mean": 0.2734375,
+    "ci95": [
+      0.1953125,
+      0.3515625
+    ],
+    "n_valid": 128
+  },
+  "roi_area_fraction": {
+    "mean": 0.20970091527822066,
+    "ci95": [
+      0.17931991499297473,
+      0.2410780497959682
+    ],
+    "n_valid": 128
+  },
+  "mass_above_area": {
+    "mean": 0.04322840901333226,
+    "ci95": [
+      0.026363564756642685,
+      0.05855772030820705
+    ],
+    "n_valid": 128
+  },
+  "correct_only": {
+    "relevance_mass": {
+      "mean": 0.264819171773299,
+      "ci95": [
+        0.19068971777794377,
+        0.341952655739977
+      ],
+      "n_valid": 36
+    },
+    "pointing_game": {
+      "mean": 0.2777777777777778,
+      "ci95": [
+        0.1388888888888889,
+        0.4444444444444444
+      ],
+      "n_valid": 36
+    }
+  },
+  "method": "xai_aware_budget0.50",
+  "target": "ground_truth disease class",
+  "n": 128,
+  "note": "Localization evidence, not segmentation accuracy or proof of faithfulness."
+}
